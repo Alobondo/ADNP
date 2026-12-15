@@ -31,7 +31,10 @@ prensa <- tibble::tribble(
   "Chile On The Rock", "2026", "Chile on the Rock || Episodio 28 de septiembre 2026 || Banda invitada: Autóctonos de Ninguna Parte", "https://www.youtube.com/watch?v=TPXDRj6rwVI",
   "Fe3dback", "2026", "Fe3dback || GOODSTOCK Radio || Banda invitada: Autóctonos de Ninguna Parte", "https://www.youtube.com/watch?si=C_IRtj5wogwpbEO4&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadXD3HrLiM3_jg_Kwh9-jouJsD6HqBtLFuTtwY-dBmRWfc8-Bo3jrGK8iEePg_aem_itsHOijnSVdl1QnCobY65Q&v=0p2KjA7me6s&feature=youtu.be",
   "Fxmedios", "2026", "Autóctonos de Ninguna Parte Estrena Canción", "https://www.instagram.com/p/DfBcvDgjrEu/?img_index=1",
-  "La Hora del Terrock", "2026", "Autóctonos de Ninguna Parte presenta su álbum “Post Digital”", "https://www.instagram.com/p/DgLoSTqksCG/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ=="
+  "La Hora del Terrock", "2026", "Autóctonos de Ninguna Parte presenta su álbum “Post Digital”", "https://www.instagram.com/p/DgLoSTqksCG/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ==",
+  "SONOROCK", "2026", "Autóctonos de Ninguna Parte lanza “Post Digital”, un disco de rock que defiende lo humano frente a la perfección y la IA", "https://sonorock.com/autoctonos-de-ninguna-parte-post-digital/",
+  "Cortopunzante", "2026", "Autóctonos de Ninguna Parte elige el error humano en “Post Digital”", "https://cortopunzante.com/autoctonos-de-ninguna-parte-elige-el-error-humano-en-post-digital/",
+  "BAMARTE", "2026", "Discos para empezar diciembre: Cazzu, Cuacci, Montaner y Autóctonos de Ninguna Parte", "https://bamarte.com.ar/novedades/discos-para-empezar-diciembre-cazzu-cuacci-montaner-y-autoctonos-de-ninguna-parte"
 )
 
 kable(prensa, col.names = c("Medio", "Año", "Titular", "URL"))

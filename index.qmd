@@ -16,14 +16,14 @@ listing:
 ::: {.adnp-hero}
 # Autóctonos de Ninguna Parte
 
-<span class="subtitle">Book de Prensa · 2026</span>
+<span class="subtitle">Book de Prensa · 2027</span>
 
 <p style="max-width:640px;margin:1.2rem auto 0;">
 Power trío de rock alternativo desde Santiago de Chile. Este sitio reúne,
-sección por sección, el mismo contenido del *book* de prensa 2026 del grupo.
+sección por sección, el mismo contenido del *book* de prensa 2027 del grupo.
 </p>
 :::
 
 
-![](images/banda-1.jpg){fig-align="center" width=45%}
+![](images/foto_carro.jpg){fig-align="center" width="50%" height="50%"}
 

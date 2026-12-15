@@ -36,9 +36,13 @@ Estudio LEROCK junto al productor José Tomás Molina: **"Sueño Perdido"**,
 
 Para el 2026, Autóctonos de Ninguna Parte inicia una nueva etapa creativa,
 con la producción de Claudio Manríquez (Jurel Sónico) y la masterización de
-Jack Endino, para lanzar una serie de nuevos singles que abrirán el camino
-hacia el próximo álbum **"PostDigital"**, reflejando el crecimiento del
+Jack Endino, para lanzar una serie de nuevos singles que abren el camino
+hacia el nuevo álbum **"PostDigital"**, reflejando el crecimiento del
 proyecto y la evolución natural de su sonido.
+
+El 2027 se proyecta para la banda con lanzamientos de su álbum 
+**"PostDigital"**, iniciados a fines del 2026 en Bar de René y sala SCD Egaña,
+y que prometen seguir en otros espacios en Santiago y regiones.
 
 ## Línea de tiempo
 
@@ -52,7 +56,8 @@ hitos <- tibble::tribble(
   2024,  'Sesiones en Estudio LEROCK (prod. José Tomás Molina)',
   2024,  '"Sueño Perdido", "Ruido" y "Sin Respiración"',
   2026,  'Nueva etapa: prod. Claudio Manríquez, masterización Jack Endino',
-  2026,  'Camino al álbum "PostDigital"'
+  2026,  'Estreno al álbum "PostDigital"',
+  2027,  'Lanzamientos en vivo álbum "PostDigital"'
 )
 
 kable(hitos, col.names = c("Año", "Hito"))
@@ -60,7 +65,7 @@ kable(hitos, col.names = c("Año", "Hito"))
 
 ```{r}
 #| label: fig-timeline
-#| fig-cap: "Hitos de Autóctonos de Ninguna Parte (2018-2026)"
+#| fig-cap: "Hitos de Autóctonos de Ninguna Parte (2018-2027)"
 #| fig-width: 8
 #| fig-height: 3.2
 ggplot(hitos, aes(x = anio, y = 1)) +

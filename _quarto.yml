@@ -10,7 +10,7 @@ lang: es
 
 website:
   title: "Autóctonos de Ninguna Parte"
-  description: "Book de prensa 2026 · Autóctonos de Ninguna Parte, power trío de rock alternativo desde Santiago de Chile."
+  description: "Book de prensa 2027 · Autóctonos de Ninguna Parte, power trío de rock alternativo desde Santiago de Chile."
   # TODO: reemplazar por la URL real una vez creado el repositorio/publicado el sitio
   site-url: "https://Alobondo.github.io/ADNP"
   repo-url: "https://github.com/Alobondo/ADNP"
@@ -52,7 +52,7 @@ website:
 
   page-footer:
     background: dark
-    left: "© 2026 Autóctonos de Ninguna Parte"
+    left: "© 2027 Autóctonos de Ninguna Parte"
     center: "Rock alternativo · Santiago, Chile"
     right:
       - icon: envelope
